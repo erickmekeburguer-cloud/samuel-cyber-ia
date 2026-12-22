@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <title>Samuel Cyber IA | Samuel Tech IA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">SC</div>
+        <div>
+          <h2>Samuel Cyber IA</h2>
+          <span>Samuel Tech IA</span>
+        </div>
+      </div>
+
+      <div class="side-label">PLATAFORMA</div>
+      <button class="nav-item active" data-section="assistant">
+        <span>✦</span> Assistente Cyber
+      </button>
+      <button class="nav-item" data-section="scanner">
+        <span>⌕</span> Analisar link
+      </button>
+
+      <div class="side-label">SISTEMA</div>
+      <div class="system-status">
+        <span class="status-dot"></span>
+        <div>
+          <strong>API conectada</strong>
+          <small>Samuel Cyber IA</small>
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        <strong>Samuel Tech IA</strong>
+        <small>Inovação que conecta você.</small>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <span class="eyebrow">CENTRAL DE SEGURANÇA DIGITAL</span>
+          <h1 id="page-title">Assistente Cyber IA</h1>
+        </div>
+        <div class="api-status">
+          <span class="status-dot"></span> Sistema online
+        </div>
+      </header>
+
+      <section id="assistant-section" class="section active">
+        <div class="welcome">
+          <div class="welcome-icon">✦</div>
+          <h2>Olá! Eu sou o Samuel Cyber IA.</h2>
+          <p>Seu assistente inteligente para orientação e análise preliminar de segurança digital.</p>
+        </div>
+
+        <div class="chat-panel">
+          <div id="chat-messages" class="messages">
+            <div class="message bot">
+              <div class="avatar">SC</div>
+              <div class="bubble">
+                Olá! Como posso ajudar com sua segurança digital hoje?
+              </div>
+            </div>
+          </div>
+
+          <form id="chat-form" class="chat-form">
+            <input
+              id="chat-input"
+              type="text"
+              placeholder="Pergunte sobre segurança digital..."
+              autocomplete="off"
+              required
+            >
+            <button type="submit" id="send-button">Enviar ➤</button>
+          </form>
+          <p class="disclaimer">As respostas são orientações informativas. Verifique informações importantes antes de tomar decisões.</p>
+        </div>
+      </section>
+
+      <section id="scanner-section" class="section">
+        <div class="scanner-card">
+          <div class="scanner-icon">⌕</div>
+          <h2>Análise preliminar de links</h2>
+          <p>Informe um endereço para receber uma avaliação inicial de possíveis sinais de risco.</p>
+
+          <form id="link-form">
+            <label for="link-input">Endereço do site</label>
+            <div class="link-input-row">
+              <input
+                id="link-input"
+                type="url"
+                placeholder="https://exemplo.com"
+                required
+              >
+              <button type="submit" id="analyze-button">Analisar link</button>
+            </div>
+          </form>
+
+          <div id="analysis-result" class="result hidden"></div>
+          <p class="disclaimer">
+            Esta ferramenta não acessa o site nem garante que ele seja seguro.
+            A análise é preliminar e não substitui uma verificação técnica completa.
+          </p>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>© 2026 Samuel Tech IA</span>
+        <span>Samuel Cyber IA • Segurança e tecnologia</span>
+      </footer>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
